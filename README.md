@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Datadog Container & Docker Monitoring](https://datadoghq.com)**  
-
-  Cloud-native container observability platform offering real-time Live Containers maps, per-container cgroup metrics, automated log collection, APM correlation, and anomaly alerts.
-
-
-
-- **[Portainer Business Edition](https://portainer.io)**  
-
-  Commercial enterprise edition of the popular container management UI adding RBAC, activity auditing, registry management, and multi-host Docker/Swarm/Kubernetes monitoring.
-
-
-
-- **[Grafana Cloud (Docker & cAdvisor Integration)](https://grafana.com)**  
-
-  Managed observability stack providing turnkey Docker monitoring dashboards powered by cAdvisor, Prometheus/Mimir metrics, Grafana Alloy, and Loki container logs.
-
-
-
-- **[Sysdig Monitor & Secure](https://sysdig.com)**  
-
-  Deep container visibility and runtime security platform powered by kernel instrumentation and eBPF to inspect system calls, network connections, and resource bottlenecks inside containers.
-
-
-
-- **[New Relic Docker & Infrastructure Monitoring](https://newrelic.com)**  
-
-  Full-stack observability solution automatically discovering running Docker containers, tracking CPU/memory throttling, and correlating container health with application traces.
-
-
-
-- **[Dynatrace Container Observability](https://dynatrace.com)**  
-
-  AI-powered monitoring platform automatically detecting Docker engines, mapping container-to-host dependencies, and pinpointing memory leaks or restart loops.
-
-
-
-- **[Sematext Docker Agent & Cloud](https://sematext.com)**  
-
-  All-in-one container monitoring and log management SaaS collecting Docker metrics, events, and structured logs from a single lightweight agent container.
-
-
-
-- **[LogicMonitor](https://logicmonitor.com)**  
-
-  Hybrid infrastructure monitoring platform featuring automated Docker container discovery, dynamic resource thresholds, and predictive capacity forecasting.
-
-
-
-- **[Site24x7 Docker Monitoring](https://site24x7.com)**  
-
-  Cloud monitoring service tracking container resource utilization, container state changes, host daemon health, and automated outage alerts.
-
-
-
-- **[SolarWinds Server & Application Monitor (SAM)](https://solarwinds.com)**  
-
-  Infrastructure and application performance monitoring suite offering Docker host and container health templates, port checks, and resource utilization alerting.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| --- | --- | --- | --- | --- |
+| **[Datadog Container & Docker Monitoring](https://datadoghq.com)** | Cloud-native container observability platform offering real-time Live Containers maps, per-container cgroup metrics, automated log collection, APM correlation, and anomaly alerts. | $15/host/month (Infrastructure Pro, annual) | **Free forever:** up to 5 hosts, 1-day metric retention (14-day full-platform free trial) | ~$60B–$68B market cap (~$4.28B TTM revenue) |
+| **[Dynatrace Container Observability](https://dynatrace.com)** | AI-powered monitoring platform automatically detecting Docker engines, mapping container-to-host dependencies, and pinpointing memory leaks or restart loops. | $7/host/month (Foundation & Discovery) / $29/host/month (Infrastructure Monitoring) | **14-day free trial** (up to 30 days via cloud marketplaces) with full platform access; no permanent free tier | ~$13B–$14.5B market cap ($2.02B FY26 revenue) |
+| **[Grafana Cloud (Docker & cAdvisor Integration)](https://grafana.com)** | Managed observability stack providing turnkey Docker monitoring dashboards powered by cAdvisor, Prometheus/Mimir metrics, Grafana Alloy, and Loki container logs. | $19/month platform fee (Pro) + usage | **Free forever:** 10,000 active metric series, 50 GB logs, 50 GB traces, 14-day retention, 3 users | $9B valuation (Series E, >$600M ARR) |
+| **[New Relic Docker & Infrastructure Monitoring](https://newrelic.com)** | Full-stack observability solution automatically discovering running Docker containers, tracking CPU/memory throttling, and correlating container health with application traces. | $0.40/GB data ingest + $10 first Full Platform user ($99/user/month thereafter on Standard) | **Free forever:** 100 GB/month data ingest, 1 Full Platform user, unlimited Basic users | $6.5B acquisition valuation (~$1B ARR) |
+| **[SolarWinds Server & Application Monitor (SAM)](https://solarwinds.com)** | Infrastructure and application performance monitoring suite offering Docker host and container health templates, port checks, and resource utilization alerting. | $2,900 base license (node/component-based) | **30-day free trial** with full application templates and node monitoring; no permanent free tier | $4.4B acquisition valuation ($796.9M FY24 revenue) |
+| **[Sysdig Monitor & Secure](https://sysdig.com)** | Deep container visibility and runtime security platform powered by kernel instrumentation and eBPF to inspect system calls, network connections, and resource bottlenecks inside containers. | $20/month est. entry (custom host/time-series quotes) | **30-day free trial** (no credit card required, ~2,000 custom metrics/host); no permanent free tier | $2.5B valuation (~$283M est. ARR) |
+| **[LogicMonitor](https://logicmonitor.com)** | Hybrid infrastructure monitoring platform featuring automated Docker container discovery, dynamic resource thresholds, and predictive capacity forecasting. | $16–$19/Hybrid Unit/month (Essentials) | **15-day free trial** across environment tiers; no permanent free tier | $2.4B valuation (>$400M ARR) |
+| **[Site24x7 Docker Monitoring](https://site24x7.com)** | Cloud monitoring service tracking container resource utilization, container state changes, host daemon health, and automated outage alerts. | $9–$10/month (Lite/Starter; 10 free containers per host license) | **Free forever:** up to 5 servers/websites (basic uptime); **30-day free trial** for full Docker monitoring | ~$52M est. ARR (Zoho Corp parent: $1.4B FY25 revenue) |
+| **[Portainer Business Edition](https://portainer.io)** | Commercial enterprise edition of the popular container management UI adding RBAC, activity auditing, registry management, and multi-host Docker/Swarm/Kubernetes monitoring. | $1,045/year (Starter plan, up to 5 nodes) | **Free forever:** up to 3 nodes with full Business Edition features (no credit card required) | ~$4.7M est. ARR ($7.2M total funding) |
+| **[Sematext Docker Agent & Cloud](https://sematext.com)** | All-in-one container monitoring and log management SaaS collecting Docker metrics, events, and structured logs from a single lightweight agent container. | $0.007/container host/hour (Standard, includes 5 containers/host) | **Free forever:** up to 3 hosts, 30-min retention (**14-day free trial** for paid plans, no credit card) | ~$2.8M est. ARR (private, acquired by Bloom Venture Partners) |
 
 
 
