@@ -133,6 +133,9 @@ The global container monitoring market is valued at approximately **$1.73 billio
 - **[Diun (Docker Image Update Notifier)](https://github.com/crazy-max/diun)** [![GitHub_Stars](https://img.shields.io/github/stars/crazy-max/diun?style=social&color=white)](https://github.com/crazy-max/diun/stargazers)  
   Open-source CLI and daemon that monitors running Docker containers and registries for new image digests and sends proactive notifications without auto-restarting production workloads.
 
+- **[Process Notify Agent](https://github.com/upWatchly/process-notify-agent)** [![GitHub_Stars](https://img.shields.io/github/stars/upWatchly/process-notify-agent?style=social&color=white)](https://github.com/upWatchly/process-notify-agent/stargazers)
+  Go agent that forwards Docker container starts, exits, restarts and health status changes to Telegram.
+
 - **[Dry](https://github.com/moncho/dry)** [![GitHub_Stars](https://img.shields.io/github/stars/moncho/dry?style=social&color=white)](https://github.com/moncho/dry/stargazers)  
   Terminal application to manage and monitor Docker hosts and Docker Swarm clusters, displaying container stats, networks, volumes, and logs.
 
